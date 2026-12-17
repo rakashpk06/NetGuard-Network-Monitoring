@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Core-Router-01",
+    "ip": "192.168.1.1",
+    "type": "Router",
+    "status": "Offline",
+    "latency": null,
+    "location": "Server Room",
+    "lastChecked": "2026-12-17T19:54:56.406Z"
+  },
+  {
+    "id": 2,
+    "name": "Switch-Floor-01",
+    "ip": "192.168.1.10",
+    "type": "Switch",
+    "status": "Offline",
+    "latency": null,
+    "location": "Floor 01",
+    "lastChecked": "2026-12-17T19:54:56.406Z"
+  },
+  {
+    "id": 3,
+    "name": "Finance-Server",
+    "ip": "192.168.1.20",
+    "type": "Server",
+    "status": "Offline",
+    "latency": null,
+    "location": "Server Room",
+    "lastChecked": "2026-12-17T19:54:56.406Z"
+  }
+]
