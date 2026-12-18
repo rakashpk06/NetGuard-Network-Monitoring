@@ -1,0 +1,41 @@
+[
+  {
+    "id": "cfc6a318-77d8-4459-aea9-46b76eb3ad26",
+    "rule": "REPEATED_CONNECTIVITY_FAILURE",
+    "title": "Repeated connectivity failures",
+    "description": "The last three recorded monitoring checks failed for Finance-Server. Review device availability and network path.",
+    "deviceId": 3,
+    "deviceName": "Finance-Server",
+    "ip": "192.168.1.20",
+    "severity": "Medium",
+    "status": "Acknowledged",
+    "createdAt": "2026-12-18T20:06:35.719Z",
+    "acknowledgedAt": "2026-12-18T20:06:47.594Z"
+  },
+  {
+    "id": "a6ec7560-0237-41d8-8be9-fa3e15725ded",
+    "rule": "REPEATED_CONNECTIVITY_FAILURE",
+    "title": "Repeated connectivity failures",
+    "description": "The last three recorded monitoring checks failed for Switch-Floor-01. Review device availability and network path.",
+    "deviceId": 2,
+    "deviceName": "Switch-Floor-01",
+    "ip": "192.168.1.10",
+    "severity": "Medium",
+    "status": "Open",
+    "createdAt": "2026-12-18T20:06:35.719Z",
+    "acknowledgedAt": null
+  },
+  {
+    "id": "fe4ef674-8a6d-49c8-a181-3713c8aa31e7",
+    "rule": "REPEATED_CONNECTIVITY_FAILURE",
+    "title": "Repeated connectivity failures",
+    "description": "The last three recorded monitoring checks failed for Core-Router-01. Review device availability and network path.",
+    "deviceId": 1,
+    "deviceName": "Core-Router-01",
+    "ip": "192.168.1.1",
+    "severity": "Medium",
+    "status": "Open",
+    "createdAt": "2026-12-18T20:06:35.719Z",
+    "acknowledgedAt": null
+  }
+]

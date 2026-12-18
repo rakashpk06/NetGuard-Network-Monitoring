@@ -1,4 +1,3 @@
-
 const express = require('express')
 const net = require('node:net')
 const { randomUUID } = require('node:crypto')
@@ -71,18 +70,29 @@ router.post('/', async (req, res, next) => {
 router.delete('/:id', async (req, res, next) => {
   try {
     const devices = await readData('devices.json')
-    const updated = devices.filter(
-      device => device.id !== req.params.id
+    const updatedDevices = devices.filter(
+      device => String(device.id) !== req.params.id
     )
 
-    if (updated.length === devices.length) {
+    if (updatedDevices.length === devices.length) {
       return res.status(404).json({
         message: 'Device not found.'
       })
     }
 
-    await writeData('devices.json', updated)
-    res.json({ message: 'Device deleted successfully.' })
+    // Remove any topology connections involving the deleted device.
+    const links = await readData('topology.json')
+    const updatedLinks = links.filter(link =>
+      link.sourceId !== req.params.id &&
+      link.targetId !== req.params.id
+    )
+
+    await writeData('devices.json', updatedDevices)
+    await writeData('topology.json', updatedLinks)
+
+    res.json({
+      message: 'Device and its topology connections deleted successfully.'
+    })
   } catch (error) {
     next(error)
   }

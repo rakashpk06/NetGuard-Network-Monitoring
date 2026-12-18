@@ -7,7 +7,7 @@
     "status": "Offline",
     "latency": null,
     "location": "Server Room",
-    "lastChecked": "2026-12-17T19:54:56.406Z"
+    "lastChecked": "2026-12-18T20:32:40.686Z"
   },
   {
     "id": 2,
@@ -17,7 +17,7 @@
     "status": "Offline",
     "latency": null,
     "location": "Floor 01",
-    "lastChecked": "2026-12-17T19:54:56.406Z"
+    "lastChecked": "2026-12-18T20:32:42.692Z"
   },
   {
     "id": 3,
@@ -27,6 +27,16 @@
     "status": "Offline",
     "latency": null,
     "location": "Server Room",
-    "lastChecked": "2026-12-17T19:54:56.406Z"
+    "lastChecked": "2026-12-18T20:32:44.683Z"
+  },
+  {
+    "id": "41050687-cfb2-4442-bffb-8ad1069c5b5e",
+    "name": "Rakash PC",
+    "ip": "10.190.159.70",
+    "type": "Computer",
+    "location": "Negombo",
+    "status": "Online",
+    "latency": 50,
+    "lastChecked": "2026-12-18T20:32:44.740Z"
   }
 ]

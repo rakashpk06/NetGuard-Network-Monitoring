@@ -1,0 +1,11 @@
+[
+  {
+    "id": "16fc28b8-9064-4c84-a58a-7304d038476a",
+    "username": "Admin",
+    "email": "admin@gmail.com",
+    "salt": "7f0bf9304249f3379744ad14e027e68f",
+    "passwordHash": "496d78efa30dae9cd0113f447f48957973bd38404dc5d583bda36ac6aff138b162cc019b005ec1e4782b3c7195c7fd9527e8963715d754f8931b81be4a0583e9",
+    "role": "Administrator",
+    "createdAt": "2026-12-18T20:16:33.193Z"
+  }
+]

@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "cd50f231-8e12-4544-8c98-db986bb991c4",
+    "title": "Device Offline: Finance-Server",
+    "device": "Finance-Server",
+    "deviceId": 3,
+    "ip": "192.168.1.20",
+    "priority": "High",
+    "status": "Open",
+    "source": "monitoring",
+    "createdAt": "2026-12-17T20:29:32.424Z"
+  },
+  {
+    "id": "37ca8338-cd34-48cc-9830-a29bc43ff7e1",
+    "title": "Device Offline: Switch-Floor-01",
+    "device": "Switch-Floor-01",
+    "deviceId": 2,
+    "ip": "192.168.1.10",
+    "priority": "High",
+    "status": "Open",
+    "source": "monitoring",
+    "createdAt": "2026-12-17T20:29:30.426Z"
+  },
+  {
+    "id": "dd79f23d-65fe-46fc-974f-d9ce5fae96e4",
+    "title": "Device Offline: Core-Router-01",
+    "device": "Core-Router-01",
+    "deviceId": 1,
+    "ip": "192.168.1.1",
+    "priority": "High",
+    "status": "Open",
+    "source": "monitoring",
+    "createdAt": "2026-12-17T20:29:28.427Z"
+  }
+]
